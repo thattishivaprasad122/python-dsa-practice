@@ -1,0 +1,7 @@
+print("-----Age Calculator-----")
+name=input("Enter your name:")
+birth_year=input("Enter your birth_year:")
+age=2026-int(birth_year)
+print("hello", name)
+print("you are",age, "years old")
+print("In 2036 your age is", age+10, "years old")
